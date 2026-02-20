@@ -1,0 +1,30 @@
+# data (do not upload large/private datasets)
+data/
+outputs/
+*.csv
+*.xlsx
+*.xls
+
+# python
+__pycache__/
+*.pyc
+.env/
+.venv/
+venv/
+env/
+
+# model artifacts
+*.pkl
+*.joblib
+*.model
+*.json
+
+# jupyter
+.ipynb_checkpoints/
+.ipython/
+
+# OS and IDE specific
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
